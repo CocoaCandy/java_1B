@@ -49,7 +49,7 @@ void main() {
         }
     }
 
-    forg (int i = 0; i < stepTotal.length; i++)
+    for (int i = 0; i < stepTotal.length; i++)
     for (int j = 0; j < stepTotal[i].length; j++)
         dongTotal{i} += stepTotal[i][j];
 
